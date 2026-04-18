@@ -5,7 +5,11 @@
       "Bash(npx create-next-app@latest strong-gym --typescript --tailwind --app --src-dir --import-alias \"@/*\" --no-git --eslint)",
       "Bash(npm install *)",
       "Bash(npx shadcn@latest init --yes --base-color slate)",
-      "Bash(npx shadcn@latest init -d)"
+      "Bash(npx shadcn@latest init -d)",
+      "Bash(npx shadcn@latest add dialog accordion toast sheet select textarea)",
+      "Bash(npm run *)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:3000/nonexistent-page)",
+      "Bash(git add *)"
     ]
   }
 }
