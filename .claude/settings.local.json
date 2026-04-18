@@ -2,7 +2,10 @@
   "permissions": {
     "allow": [
       "Read(//Users/ansem/Desktop/Claude-Cowork/Проекты/**)",
-      "Bash(npx create-next-app@latest strong-gym --typescript --tailwind --app --src-dir --import-alias \"@/*\" --no-git --eslint)"
+      "Bash(npx create-next-app@latest strong-gym --typescript --tailwind --app --src-dir --import-alias \"@/*\" --no-git --eslint)",
+      "Bash(npm install *)",
+      "Bash(npx shadcn@latest init --yes --base-color slate)",
+      "Bash(npx shadcn@latest init -d)"
     ]
   }
 }
