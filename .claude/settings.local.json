@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//Users/ansem/Desktop/Claude-Cowork/Проекты/**)",
+      "Bash(npx create-next-app@latest strong-gym --typescript --tailwind --app --src-dir --import-alias \"@/*\" --no-git --eslint)"
+    ]
+  }
+}
