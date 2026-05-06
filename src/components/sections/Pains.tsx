@@ -37,7 +37,7 @@ export function Pains() {
   const shouldReduce = useReducedMotion()
 
   return (
-    <section className="py-24 lg:py-32 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto" aria-labelledby="pains-heading">
+    <section className="pt-12 pb-12 lg:pt-16 lg:pb-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto" aria-labelledby="pains-heading">
       <Reveal>
         <p className="font-mono-sf text-[#C6FF3D] text-xs tracking-widest uppercase mb-4">
           Узнаёте себя?
@@ -107,7 +107,7 @@ export function Pains() {
         <div className="bg-[#141418] border border-[#26262C] rounded-3xl p-8 sm:p-10 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
           <div>
             <p className="font-display font-black text-[#F5F5F5] text-xl sm:text-2xl leading-tight">
-              Разберём ваш зал за один выезд
+              Продиагностируем ваш зал за один выезд
             </p>
             <p className="text-[#A8A8B3] text-sm mt-2">
               Диагностика всего оборудования + план работ с ценами

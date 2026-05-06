@@ -9,9 +9,10 @@ type Props = {
   priority?: boolean
   fill?: boolean
   sizes?: string
+  objectPosition?: string
 }
 
-export function Media({ slotId, className, priority = false, fill = false, sizes }: Props) {
+export function Media({ slotId, className, priority = false, fill = false, sizes, objectPosition = 'center' }: Props) {
   const slot = MEDIA[slotId]
 
   if (!slot) {
@@ -25,6 +26,20 @@ export function Media({ slotId, className, priority = false, fill = false, sizes
   }
 
   if (!slot.src) {
+    // fill mode: no aspect-ratio, placeholder fills the container
+    if (fill) {
+      return (
+        <div className={cn('absolute inset-0 overflow-hidden', className)}>
+          <PhotoPlaceholder
+            slotId={slot.id}
+            description={slot.description}
+            aspectRatio={slot.aspectRatio}
+            className="w-full h-full rounded-none"
+            noAspect
+          />
+        </div>
+      )
+    }
     return (
       <PhotoPlaceholder
         slotId={slot.id}
@@ -39,7 +54,7 @@ export function Media({ slotId, className, priority = false, fill = false, sizes
 
   if (fill) {
     return (
-      <div className={cn('relative overflow-hidden', className)}>
+      <div className={cn('absolute inset-0 overflow-hidden', className)}>
         <Image
           src={slot.src}
           alt={slot.alt}
@@ -47,6 +62,7 @@ export function Media({ slotId, className, priority = false, fill = false, sizes
           priority={priority}
           sizes={sizes ?? '100vw'}
           className="object-cover"
+          style={{ objectPosition }}
         />
       </div>
     )
@@ -64,6 +80,7 @@ export function Media({ slotId, className, priority = false, fill = false, sizes
         priority={priority}
         sizes={sizes ?? '(max-width: 768px) 100vw, 50vw'}
         className="object-cover"
+        style={{ objectPosition }}
       />
     </div>
   )

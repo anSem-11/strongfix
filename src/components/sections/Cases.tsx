@@ -8,7 +8,7 @@ export function Cases() {
   return (
     <section
       id="cases"
-      className="py-24 lg:py-32 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto"
+      className="pt-12 pb-24 lg:pt-16 lg:pb-32 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto"
       aria-labelledby="cases-heading"
     >
       <Reveal>

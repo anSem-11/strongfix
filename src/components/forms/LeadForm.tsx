@@ -76,7 +76,7 @@ export function LeadForm({ onSuccess, defaultTariff, className }: Props) {
       onSuccess?.()
     } catch {
       toast.error('Не удалось отправить заявку', {
-        description: 'Позвоните нам напрямую: +7 (999) 123-45-67',
+        description: 'Позвоните нам напрямую: +7 (950) 023-23-76',
       })
     }
   }
@@ -128,7 +128,7 @@ export function LeadForm({ onSuccess, defaultTariff, className }: Props) {
           <input
             id="lead-phone"
             type="tel"
-            placeholder="+7 (999) 123-45-67"
+            placeholder="+7 (950) 023-23-76"
             autoComplete="tel"
             className={cn(fieldClass, errors.phone && 'border-red-500')}
             {...register('phone')}

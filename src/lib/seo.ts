@@ -34,7 +34,7 @@ export const STRUCTURED_DATA_LOCAL_BUSINESS = {
   description:
     'Ремонт и обслуживание коммерческого фитнес-оборудования в Санкт-Петербурге. Срочный ремонт, профилактика, запчасти.',
   url: BASE_URL,
-  telephone: '+7-999-123-45-67', // TODO: заменить на реальный телефон
+  telephone: '+7-950-023-23-76',
   email: 'hello@strongfix.ru', // TODO: заменить на реальный email
   address: {
     '@type': 'PostalAddress',

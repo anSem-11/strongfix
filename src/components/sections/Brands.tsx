@@ -2,7 +2,6 @@
 
 import { useState } from 'react'
 import { Reveal } from '@/components/motion/Reveal'
-import { Marquee } from '@/components/motion/Marquee'
 import { BRANDS } from '@/content/brands'
 import { cn } from '@/lib/cn'
 import Image from 'next/image'
@@ -26,7 +25,7 @@ function BrandLogo({ brand }: { brand: (typeof BRANDS)[number] }) {
           alt={brand.name}
           width={120}
           height={40}
-          className="object-contain max-h-10 opacity-70 hover:opacity-100 transition-opacity"
+          className={cn('object-contain max-h-10 transition-opacity', hovered ? 'opacity-100' : 'opacity-70')}
         />
       ) : (
         // Текстовый плейсхолдер логотипа
@@ -84,19 +83,6 @@ export function Brands() {
           ))}
         </div>
       </div>
-
-      {/* Marquee */}
-      <Marquee speed={35} className="w-full">
-        {BRANDS.map((brand) => (
-          <span
-            key={brand.id}
-            className="font-display font-black text-sm text-[#A8A8B3] uppercase tracking-widest whitespace-nowrap"
-          >
-            {brand.name}
-            <span className="mx-6 text-[#26262C]">·</span>
-          </span>
-        ))}
-      </Marquee>
     </section>
   )
 }

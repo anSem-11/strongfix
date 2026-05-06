@@ -102,11 +102,11 @@ export function Footer() {
             <ul className="space-y-3">
               <li>
                 <a
-                  href="tel:+79991234567" // TODO: заменить на реальный телефон
+                  href="tel:+79500232376"
                   className="flex items-center gap-2 text-sm text-[#A8A8B3] hover:text-[#C6FF3D] transition-colors font-mono-sf"
                 >
                   <Phone className="w-3.5 h-3.5 flex-shrink-0" />
-                  +7 (999) 123-45-67
+                  +7 (950) 023-23-76
                 </a>
               </li>
               <li>

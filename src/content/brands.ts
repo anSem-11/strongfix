@@ -6,21 +6,21 @@ export type Brand = {
 }
 
 export const BRANDS: Brand[] = [
-  { id: 'technogym',      name: 'Technogym',       logoSrc: null, category: 'cardio' },      // TODO: заменить на реальный логотип
-  { id: 'matrix',         name: 'Matrix',          logoSrc: null, category: 'cardio' },      // TODO: заменить на реальный логотип
-  { id: 'precor',         name: 'Precor',          logoSrc: null, category: 'cardio' },      // TODO: заменить на реальный логотип
-  { id: 'life-fitness',   name: 'Life Fitness',    logoSrc: null, category: 'cardio' },      // TODO: заменить на реальный логотип
-  { id: 'hammer',         name: 'Hammer Strength', logoSrc: null, category: 'strength' },    // TODO: заменить на реальный логотип
-  { id: 'cybex',          name: 'Cybex',           logoSrc: null, category: 'strength' },    // TODO: заменить на реальный логотип
-  { id: 'stairmaster',    name: 'StairMaster',     logoSrc: null, category: 'cardio' },      // TODO: заменить на реальный логотип
-  { id: 'star-trac',      name: 'Star Trac',       logoSrc: null, category: 'cardio' },      // TODO: заменить на реальный логотип
-  { id: 'sole',           name: 'Sole',            logoSrc: null, category: 'cardio' },      // TODO: заменить на реальный логотип
-  { id: 'true-fitness',   name: 'True Fitness',    logoSrc: null, category: 'cardio' },      // TODO: заменить на реальный логотип
-  { id: 'nautilus',       name: 'Nautilus',        logoSrc: null, category: 'strength' },    // TODO: заменить на реальный логотип
-  { id: 'body-solid',     name: 'Body-Solid',      logoSrc: null, category: 'strength' },    // TODO: заменить на реальный логотип
-  { id: 'vasil',          name: 'Vasil',           logoSrc: null, category: 'strength' },    // TODO: заменить на реальный логотип
-  { id: 'bh-fitness',     name: 'BH Fitness',      logoSrc: null, category: 'cardio' },      // TODO: заменить на реальный логотип
-  { id: 'spirit',         name: 'Spirit Fitness',  logoSrc: null, category: 'cardio' },      // TODO: заменить на реальный логотип
-  { id: 'impulse',        name: 'Impulse',         logoSrc: null, category: 'strength' },    // TODO: заменить на реальный логотип
-  { id: 'freemotion',     name: 'Freemotion',      logoSrc: null, category: 'functional' },  // TODO: заменить на реальный логотип
+  { id: 'technogym',      name: 'Technogym',       logoSrc: '/images/brands/technogym.svg',       category: 'cardio' },
+  { id: 'matrix',         name: 'Matrix',          logoSrc: '/images/brands/matrix.avif',          category: 'cardio' },
+  { id: 'precor',         name: 'Precor',          logoSrc: '/images/brands/precor.svg',           category: 'cardio' },
+  { id: 'life-fitness',   name: 'Life Fitness',    logoSrc: '/images/brands/life-fitness.svg',     category: 'cardio' },
+  { id: 'hammer',         name: 'Hammer Strength', logoSrc: '/images/brands/hammer-strength.svg',  category: 'strength' },
+  { id: 'cybex',          name: 'Cybex',           logoSrc: '/images/brands/cybex.png',            category: 'strength' },
+  { id: 'stairmaster',    name: 'StairMaster',     logoSrc: '/images/brands/stair-master.png',      category: 'cardio' },
+  { id: 'star-trac',      name: 'Star Trac',       logoSrc: '/images/brands/startrac.png',         category: 'cardio' },
+  { id: 'sole',           name: 'Sole',            logoSrc: '/images/brands/sole.svg',             category: 'cardio' },
+  { id: 'true-fitness',   name: 'True Fitness',    logoSrc: '/images/brands/true-fitness.png',     category: 'cardio' },
+  { id: 'nautilus',       name: 'Nautilus',        logoSrc: '/images/brands/nautilus.svg',         category: 'strength' },
+  { id: 'body-solid',     name: 'Body-Solid',      logoSrc: '/images/brands/body-solid.webp',      category: 'strength' },
+  { id: 'vasil',          name: 'Vasil',           logoSrc: '/images/brands/vasil.png',            category: 'strength' },
+  { id: 'bh-fitness',     name: 'BH Fitness',      logoSrc: '/images/brands/bh-fitness.png',       category: 'cardio' },
+  { id: 'spirit',         name: 'Spirit Fitness',  logoSrc: '/images/brands/spirit.png',           category: 'cardio' },
+  { id: 'impulse',        name: 'Impulse',         logoSrc: '/images/brands/impulse.webp',         category: 'strength' },
+  { id: 'freemotion',     name: 'Freemotion',      logoSrc: '/images/brands/freemotion.png',       category: 'functional' },
 ]

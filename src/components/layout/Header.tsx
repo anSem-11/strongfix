@@ -63,10 +63,10 @@ export function Header() {
           {/* Desktop CTA */}
           <div className="hidden lg:flex items-center gap-4">
             <a
-              href="tel:+79991234567" // TODO: заменить на реальный телефон
+              href="tel:+79500232376"
               className="font-mono-sf text-sm text-[#A8A8B3] hover:text-[#C6FF3D] transition-colors"
             >
-              +7 (999) 123-45-67
+              +7 (950) 023-23-76
             </a>
             <LeadDialog
               trigger={
@@ -117,10 +117,10 @@ export function Header() {
 
                 <div className="mt-auto space-y-3">
                   <a
-                    href="tel:+79991234567" // TODO: заменить на реальный телефон
+                    href="tel:+79500232376"
                     className="flex items-center gap-2 text-[#A8A8B3] hover:text-[#C6FF3D] font-mono-sf"
                   >
-                    +7 (999) 123-45-67
+                    +7 (950) 023-23-76
                   </a>
                   <LeadDialog
                     trigger={

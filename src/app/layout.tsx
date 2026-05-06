@@ -24,6 +24,7 @@ const jetbrainsMono = JetBrains_Mono({
 })
 
 export const metadata: Metadata = {
+  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? 'https://strongfix.ru'),
   title: {
     template: '%s — StrongFix',
     default: 'StrongFix — Ремонт и обслуживание тренажёров в СПб',
@@ -47,7 +48,7 @@ export const metadata: Metadata = {
     siteName: 'StrongFix',
     title: 'StrongFix — Ремонт и обслуживание тренажёров в СПб',
     description:
-      'Держим ваш зал в строю. Без простоев. Срочный ремонт, профилактика, запчасти — 13+ лет опыта.',
+      'Держим ваш зал в форме. Без простоев. Срочный ремонт, профилактика, запчасти — 13+ лет опыта.',
   },
   twitter: {
     card: 'summary_large_image',

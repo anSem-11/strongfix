@@ -66,7 +66,7 @@ export function FAQ() {
   return (
     <section
       id="faq"
-      className="py-24 lg:py-32 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto"
+      className="pt-12 pb-24 lg:pt-16 lg:pb-32 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto"
       aria-labelledby="faq-heading"
     >
       <Reveal>
@@ -96,7 +96,7 @@ export function FAQ() {
               <p className="text-[#F5F5F5] text-sm font-medium mb-2">Не нашли ответ?</p>
               <p className="text-[#A8A8B3] text-xs mb-4">Спросите напрямую — ответим честно.</p>
               <a
-                href="tel:+79991234567" // TODO: заменить на реальный телефон
+                href="tel:+79500232376"
                 className="block w-full text-center bg-[#C6FF3D] text-[#0B0B0F] font-display font-black text-sm py-3 rounded-xl hover:bg-[#d4ff5a] transition-colors"
               >
                 Позвонить

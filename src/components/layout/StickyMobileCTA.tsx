@@ -22,7 +22,7 @@ export function StickyMobileCTA() {
       aria-label="Быстрый контакт"
     >
       <a
-        href="tel:+79991234567" // TODO: заменить на реальный телефон
+        href="tel:+79500232376"
         className="flex items-center justify-center gap-2 flex-1 bg-[#141418] border border-[#26262C] text-[#F5F5F5] font-medium text-sm py-3 rounded-xl"
         aria-label="Позвонить в StrongFix"
       >

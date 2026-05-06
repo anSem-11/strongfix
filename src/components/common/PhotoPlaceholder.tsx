@@ -6,6 +6,7 @@ type Props = {
   description: string
   aspectRatio?: string
   className?: string
+  noAspect?: boolean // for fill mode: skip aspect-ratio style
 }
 
 export function PhotoPlaceholder({
@@ -13,8 +14,8 @@ export function PhotoPlaceholder({
   description,
   aspectRatio = '16/9',
   className,
+  noAspect = false,
 }: Props) {
-  // Derive recommended dimensions from aspect ratio string
   const dimensionHint: Record<string, string> = {
     '16/9': '1920×1080 · 16:9',
     '4/5': '800×1000 · 4:5',
@@ -31,11 +32,11 @@ export function PhotoPlaceholder({
         'relative overflow-hidden bg-[#1A1A20] border-2 border-dashed border-[#C6FF3D]/30 rounded-2xl group',
         className,
       )}
-      style={{ aspectRatio: aspectRatio.replace('/', ' / ') }}
+      style={noAspect ? undefined : { aspectRatio: aspectRatio.replace('/', ' / ') }}
       role="img"
-      aria-label={`Плейсхолдер: ${description}`}
+      aria-label={`Фото: ${description}`}
     >
-      {/* Diagonal hatch pattern */}
+      {/* Diagonal hatch */}
       <svg
         className="absolute inset-0 w-full h-full opacity-[0.06]"
         xmlns="http://www.w3.org/2000/svg"
@@ -49,9 +50,9 @@ export function PhotoPlaceholder({
         <rect width="100%" height="100%" fill={`url(#hatch-${slotId})`} />
       </svg>
 
-      {/* Content */}
+      {/* Label */}
       <div className="absolute inset-0 flex flex-col items-center justify-center p-4 text-center">
-        <div className="border-2 border-dashed border-[#C6FF3D]/40 rounded-xl p-4 sm:p-6 max-w-xs">
+        <div className="border-2 border-dashed border-[#C6FF3D]/40 rounded-xl p-4 max-w-xs">
           <ImageIcon className="w-8 h-8 text-[#C6FF3D]/50 mx-auto mb-3" aria-hidden="true" />
           <p className="font-mono-sf text-[#C6FF3D] text-sm font-bold tracking-wider mb-1.5">
             [{slotId}]

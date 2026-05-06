@@ -11,7 +11,7 @@ export function Pricing() {
   return (
     <section
       id="pricing"
-      className="py-24 lg:py-32 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto"
+      className="pt-12 pb-24 lg:pt-16 lg:pb-32 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto"
       aria-labelledby="pricing-heading"
     >
       <Reveal>
@@ -60,7 +60,7 @@ export function Pricing() {
                 <div className="flex items-end gap-2 mb-2">
                   <span
                     className="font-display font-black text-[#C6FF3D] leading-none font-mono-sf"
-                    style={{ fontSize: 'clamp(56px, 8vw, 120px)' }}
+                    style={{ fontSize: 'clamp(32px, 5vw, 64px)' }}
                   >
                     {plan.price}
                   </span>

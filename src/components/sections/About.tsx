@@ -39,6 +39,7 @@ export function About() {
             slotId="OWNER_MAIN"
             className="rounded-3xl overflow-hidden w-full"
             sizes="(max-width: 1024px) 100vw, 40vw"
+            objectPosition="top"
           />
         </Reveal>
 
@@ -49,7 +50,7 @@ export function About() {
             <div className="bg-[#141418] border border-[#26262C] rounded-3xl p-6 sm:p-8">
               <p className="text-4xl text-[#C6FF3D] font-display font-black leading-none mb-3" aria-hidden="true">"</p>
               <p className="text-[#F5F5F5] text-base sm:text-lg leading-relaxed font-medium">
-                13 лет я занимаюсь одним делом — держу тренажёры в рабочем состоянии. За это время научился чинить то, что другие называют «нечинибельным», и находить запчасти туда, где их «нет».
+                13 лет я занимаюсь одним делом — держу тренажёры в рабочем состоянии. За это время научился чинить то, что другие называют «нечинибельным», и находить запчасти там, где их «нет».
               </p>
               <p className="text-[#A8A8B3] text-sm mt-4 font-mono-sf">— Алексей Лисовский, основатель StrongFix</p>
             </div>
@@ -60,7 +61,7 @@ export function About() {
             <div className="bg-[#141418] border border-[#26262C] rounded-3xl p-6 flex flex-col gap-4">
               <BigNumber value="13+" label="лет в ремонте" />
               <BigNumber value="20+" label="марок тренажёров" delay={0.05} />
-              <BigNumber value="50+" label="клубов СПб" delay={0.1} />
+              <BigNumber value="50+" label="клубов Москвы, СПб и ЛО" delay={0.1} />
             </div>
           </Reveal>
 

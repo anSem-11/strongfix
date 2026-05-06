@@ -1,6 +1,5 @@
 import { ImageResponse } from 'next/og'
 
-export const runtime = 'edge'
 export const alt = 'StrongFix — Ремонт и обслуживание тренажёров в СПб'
 export const size = { width: 1200, height: 630 }
 export const contentType = 'image/png'
@@ -37,30 +36,31 @@ export default function OgImage() {
           >
             🔧
           </div>
-          <span style={{ color: '#F5F5F5', fontSize: 28, fontWeight: 900, letterSpacing: '-1px' }}>
-            STRONG<span style={{ color: '#C6FF3D' }}>FIX</span>
-          </span>
+          <div style={{ display: 'flex', color: '#F5F5F5', fontSize: 28, fontWeight: 900, letterSpacing: '-1px' }}>
+            <span>STRONG</span><span style={{ color: '#C6FF3D' }}>FIX</span>
+          </div>
         </div>
 
         {/* Center: Headline */}
-        <div>
+        <div style={{ display: 'flex', flexDirection: 'column' }}>
           <p style={{ color: '#A8A8B3', fontSize: 18, margin: '0 0 16px', letterSpacing: '3px', textTransform: 'uppercase' }}>
             Ремонт и обслуживание тренажёров
           </p>
-          <h1
+          <div
             style={{
+              display: 'flex',
+              flexDirection: 'column',
               color: '#F5F5F5',
               fontSize: 80,
               fontWeight: 900,
               lineHeight: 0.9,
-              margin: 0,
               letterSpacing: '-4px',
               textTransform: 'uppercase',
             }}
           >
-            Держим ваш зал{'\n'}
+            <span>Держим ваш зал</span>
             <span style={{ color: '#C6FF3D' }}>в строю</span>
-          </h1>
+          </div>
         </div>
 
         {/* Bottom: Metrics + city */}
